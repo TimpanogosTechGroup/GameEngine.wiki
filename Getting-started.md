@@ -9,9 +9,9 @@ Then publicly extend your class with the Application class.
 
 The Application class has four methods, three of which are virtual and must be defined by you.
 
-`	void initialize();
-	void run();
-	void shutdown();`
+`	void initialize();'
+	'void run();'
+	'void shutdown();`
 
 The function is called to so you can initialize the Game Engine and any other subsystems, resources and such are needed for your game. The run() function is primarily to start the main loop inside the Game Engine, essentially starting of the rendering and updating the game. Finally, the shutdown method will be called once the game is finished, in this function you will be doing some basic cleanup, delete pointers and shut down the game engine.
 
