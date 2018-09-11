@@ -39,7 +39,7 @@ public:
 
 And this StartApp.cpp file (I have included memory management code in here)
 
-#include "StartApp.h"
+`#include "StartApp.h"
 #include "World.h"
 #include "Logger.h"
 
@@ -114,4 +114,4 @@ int main(int argc, char** argv) {
 	app.launch();
 
 	return 0;
-}
+}`
