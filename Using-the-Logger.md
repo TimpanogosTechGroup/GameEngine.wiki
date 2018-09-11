@@ -18,6 +18,6 @@ Here is an example of the code that is used to log the code given in the above e
 
 The code follows this format where the Logger::LoggerLevel is the type of message, DEBUG, INFO, WARN, SEVERE, ERROR. And the message is simply a const char* containing the message you want to be logged.
 
-`Logger::Log<AssetManager>(Logger::LoggerLevel, message);`
+`Logger::Log<AssetManager>(Logger::LoggerLevel level, const char* message);`
 
 Inside the <> after the Logger::Log put the name of the class you are currently working in. This keeps track of where the message came from and will help in debugging. The timestamp is automatically determined when you call the function.
