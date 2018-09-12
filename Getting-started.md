@@ -20,12 +20,12 @@ The last piece we need is to define the entry point or main method. Inside the m
 Your final code should resemble something like this SartApp.h file
 
 > #ifndef START_APP_H
-#define START_APP_H
-
-#include "Application.h"
-class StartApp :
-	public Application
-{
+>#define START_APP_H
+>
+>#include "Application.h"
+>class StartApp :
+>	public Application
+>{
 public:
 	StartApp();
 	~StartApp();
