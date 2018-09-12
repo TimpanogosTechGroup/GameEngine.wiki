@@ -19,6 +19,4 @@ The last piece we need is to define the entry point or main method. Inside the m
 
 Your final code should resemble something like this SartApp.h file
 
-#endif
-
 And this StartApp.cpp file (I have included memory management code in here)
