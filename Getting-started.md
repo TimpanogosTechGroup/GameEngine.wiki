@@ -124,3 +124,118 @@ int main(int argc, char** argv) {
 	return 0;
 }
 ```
+
+Next step is to get something to show up. The most important parts are the GameEngine, World and Camera classes. All of these are required to display something on the screen.
+
+We first need to set up the system to handle all the input management, rendering fonts etc. This is done by making a Game Engine class and initializing it. The GameEngine class is already included in the Application.h header. Make a new GameEngine, World and Camera var in your StartApp.h.
+
+```
+GameEngine engine;
+World* world;
+Camera* camera;
+```
+
+In your StartApp.cpp class in the `initialize();` function initialize the GameEngine add all subsystems, the world and create your camera.
+
+```
+engine.initialize(GameEngine::GAME_ENGINE_ALL_SUBSYSTEMS);
+world = new World();
+world.initialize();
+camera = new Camera();
+```
+
+Next, add the camera to the world and add the world to the GameEngine.
+
+```
+world->setActiveCamera(camera);
+engine.setWorld(world);
+```
+
+In the `void run();` function run the game engine main loop by calling `engine.run();`
+Next, don't forget to shut down the engine and world properly when the game is done.
+```
+engine.shutdown();
+world->shutdown();
+```
+
+That will get everything up and going, you can add anything to the world as an entity and it will show up in the world.
+And just to spice it up a bit lets add a nice background to our world. To do this we can use the AssetManager to load a cube map and set the worlds cube map. To do this we just use the following code.
+
+`world->setCubeMap(AssetManager::LoadCubeMap("Texture\\cubemap\\morning"));`
+
+Now your StartApp.h and StartApp.cpp files should look something like this.
+
+```
+#ifndef START_APP_H
+#define START_APP_H
+
+#include "Application.h"
+class StartApp :
+	public Application
+{
+public:
+	StartApp();
+	~StartApp();
+
+	void run();
+	void initialize();
+	void shutdown();
+
+	GameEngine engine;
+	World* world;
+	Camera* camera;
+};
+
+#endif
+```
+This doesn't have any of the comments.
+```
+#include "StartApp.h"
+//#include "World.h"
+
+// Memory detection
+#ifdef _MSC_VER
+#define _CRTDBG_MAP_ALLOC
+#include <crtdbg.h>
+#define VS_MEM_CHECK _CrtSetDbgFlag(_CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF)
+#endif
+
+StartApp::StartApp()
+{
+}
+
+StartApp::~StartApp()
+{
+	delete camera, world;
+}
+
+void StartApp::initialize() {
+	engine.initialize(GameEngine::GAME_ENGINE_ALL_SUBSYSTEMS);
+
+	world = new World(); // Create a new world instance
+	world->initialize(); // Initialize the world
+	camera = new Camera();
+	world->setActiveCamera(camera); // Set the active camera, TODO create more controls to change camera etc.
+	world->setCubeMap(AssetManager::LoadCubeMap("Texture\\cubemap\\morning")); // Load cube map and such into engine and set World's cubemap
+	engine.setWorld(world); // Set the current world in Game Engine, will recieve updates, events, rendering calls etc.
+}
+
+void StartApp::run() {
+	engine.run();
+}
+
+void StartApp::shutdown() {
+	world->shutdown();
+	engine.shudown();
+}
+
+int main(int argc, char** argv) {
+
+	VS_MEM_CHECK;
+	
+	StartApp app;
+	app.launch();
+
+	return 0;
+}
+```
