@@ -218,7 +218,8 @@ void StartApp::initialize() {
         // Set the active camera, TODO create more controls to change camera etc.
 	world->setActiveCamera(camera); 
 	world->setCubeMap(AssetManager::LoadCubeMap("Texture\\cubemap\\morning")); 
-        // Set the current world in Game Engine, will recieve updates, events, rendering calls
+        // Set the current world in Game Engine, 
+        // will recieve updates, events, rendering calls
 	engine.setWorld(world);
 }
 
