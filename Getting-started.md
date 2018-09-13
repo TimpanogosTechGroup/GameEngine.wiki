@@ -5,7 +5,7 @@ There is no entry point written in the Game Engine as it is just an Engine. Ther
 `#include "Application.h"`
 
 Then publicly extend your class with the Application class.
-`class StartApp : public Application`
+`class StartApp: public Application`
 
 The Application class has four methods, three of which are virtual and must be defined by you.
 
@@ -17,7 +17,7 @@ The Application class has four methods, three of which are virtual and must be d
 
 The function is called to so you can initialize the Game Engine and any other subsystems, resources and such are needed for your game. The run() function is primarily to start the main loop inside the Game Engine, essentially starting of the rendering and updating the game. Finally, the shutdown method will be called once the game is finished, in this function you will be doing some basic cleanup, delete pointers and shut down the game engine.
 
-The last piece we need is to define the entry point or main method. Inside the main method you will create an instance of the class you have just written up and call the `launch();` function. This will hand over the process off to the game engine which in turn will call the initialize, run and shutdown methods.
+The last piece we need is to define the entry point or main method. Inside the main method, you will create an instance of the class you have just written up and call the `launch();` function. This will hand over the process off to the game engine which in turn will call the initialize, run and shutdown methods.
 
 Your final code should resemble something like this SartApp.h file
 
@@ -76,56 +76,39 @@ StartApp::~StartApp()
 }
 
 /*
-	This function is designed to start up and initialize evrything
+	This function is designed to start up and initialize everything
 	There is a very specific order that the subsystems must be initialized in
 	This function is designed to reduce the errors and manage the most important initialization for you
 
-	First initialize the Game Engine and all the subsystems you will need
+	First, initialize the Game Engine and all the subsystems you will need
 
-	Second initialize any other subsystems that are not initialized by the game engine
+	Second, initialize any other subsystems that are not initialized by the game engine
 		These are game specific subsystems
 
-	Third initialize the world and GUI manager etc. You can also load some resources, basic ones just for the gui
+	Third initialize the world and GUI manager etc. You can also load some resources, basic ones just for the GUI
 
-	Forth add GUI elemnts and load some resources. You can seperate the loading of resources
-		You can either do it all here, and if you have done the Game Engine initialization properly
-		You will have a loading screen, or you can create your own costum screen and load somewhere else
+	Fourth add GUI elements and load some resources. You can separate the loading of resources
+		You can either do it all here and if you have done the Game Engine initialization properly
+		You will have a loading screen, or you can create your own custom screen and load somewhere else
 		Must load all essential resources here
 
-	Fifth register proccess that need to take place, eg. final resource laoding
+	Fifth register process that need to take place, eg. final resource loading
 */
-void StartApp::initialize() {
-	GameEngine::getInstance().initialize(GameEngine::GAME_ENGINE_ALL_SUBSYSTEMS);
-
-	World* world = new World(); // Create a new world instance
-	world->initialize(); // Initialize the world
-	world->setActiveCamera(new Camera()); // Set the active camera, TODO create more controls to change camera etc.
-	world->setCubeMap(AssetManager::LoadCubeMap("Texture\\cubemap\\morning")); // Load cube map and such into engine and set World's cubemap
-	GameEngine::getInstance().setWorld(world); // Set the current world in Game Engine, will recieve updates, events, rendering calls etc.
-	AssetManager::LoadModelFull("Caltrop"); // Load model into world
-	world->addEntityToWorld(new RandomEntity("Caltrop")); // Add entity with model
-
-	//Logger::Log<StartApp>(DEBUG, "Hello");
-}
+void StartApp::initialize() {}
 
 /*
-	This passes the proccess to the Game Engine to run the main loop, it is called after the initialization
-	Or you can direcrtly call all the rendering calls in the World and in the Renderer
-	Have fun with that one hahahaha
+	This passes the process to the Game Engine to run the main loop, it is called after the initialization
+	Or you can directly call all the rendering calls in the World and in the Renderer
+	Have fun with that one hahaha
 */
-void StartApp::run() {
-	GameEngine::getInstance().run();
-}
+void StartApp::run() {}
 
-void StartApp::shutdown() {
-	GameEngine::getInstance().shudown();
-	GameEngine::destroy();
-}
+void StartApp::shutdown() {}
 
 /*
-	This is the start up template script, this just creates a new StartApp instance
-	And then hands over the proccess to the application.
-	This function will then handle background proccess, and calls a few callback functions
+	This is the startup template script, this just creates a new StartApp instance
+	And then hands over the process to the application.
+	This function will then handle background process and calls a few callback functions
 	These call back functions can be used to start up the game engine and set up your game
 */
 int main(int argc, char** argv) {
