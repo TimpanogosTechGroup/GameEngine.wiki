@@ -9,7 +9,8 @@ Then publicly extend your class with the Application class.
 
 The Application class has four methods, three of which are virtual and must be defined by you.
 
-```	void initialize();
+```	
+        void initialize();
 	void run();
 	void shutdown();
 ```
