@@ -78,26 +78,29 @@ StartApp::~StartApp()
 /*
 	This function is designed to start up and initialize everything
 	There is a very specific order that the subsystems must be initialized in
-	This function is designed to reduce the errors and manage the most important initialization for you
+	This function is designed to reduce the errors and manage the most 
+        important initialization for you
 
 	First, initialize the Game Engine and all the subsystems you will need
 
 	Second, initialize any other subsystems that are not initialized by the game engine
 		These are game specific subsystems
 
-	Third initialize the world and GUI manager etc. You can also load some resources, basic ones just for the GUI
+	Third initialize the world and GUI manager etc. You can also load some resources, 
+        basic ones just for the GUI
 
-	Fourth add GUI elements and load some resources. You can separate the loading of resources
-		You can either do it all here and if you have done the Game Engine initialization properly
-		You will have a loading screen, or you can create your own custom screen and load somewhere else
-		Must load all essential resources here
+	Fourth add GUI elements and load some resources. You can separate the loading 
+        of resources. You can either do it all here and if you have done the Game Engine 
+        initialization properly. You will have a loading screen, or you can create your 
+        own custom screen and load somewhere else. Must load all essential resources here
 
 	Fifth register process that need to take place, eg. final resource loading
 */
 void StartApp::initialize() {}
 
 /*
-	This passes the process to the Game Engine to run the main loop, it is called after the initialization
+	This passes the process to the Game Engine to run the main loop, it is called 
+        after the initialization.
 	Or you can directly call all the rendering calls in the World and in the Renderer
 	Have fun with that one hahaha
 */
