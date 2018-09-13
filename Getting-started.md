@@ -215,9 +215,11 @@ void StartApp::initialize() {
 	world = new World(); // Create a new world instance
 	world->initialize(); // Initialize the world
 	camera = new Camera();
-	world->setActiveCamera(camera); // Set the active camera, TODO create more controls to change camera etc.
-	world->setCubeMap(AssetManager::LoadCubeMap("Texture\\cubemap\\morning")); // Load cube map and such into engine and set World's cubemap
-	engine.setWorld(world); // Set the current world in Game Engine, will recieve updates, events, rendering calls etc.
+        // Set the active camera, TODO create more controls to change camera etc.
+	world->setActiveCamera(camera); 
+	world->setCubeMap(AssetManager::LoadCubeMap("Texture\\cubemap\\morning")); 
+        // Set the current world in Game Engine, will recieve updates, events, rendering calls
+	engine.setWorld(world);
 }
 
 void StartApp::run() {
