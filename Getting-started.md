@@ -112,7 +112,7 @@ void StartApp::shutdown() {}
 	This is the startup template script, this just creates a new StartApp instance
 	And then hands over the process to the application.
 	This function will then handle background process and calls a few callback functions
-	These call back functions can be used to start up the game engine and set up your game
+	These call back functions can be used to start up and set up your game
 */
 int main(int argc, char** argv) {
 
