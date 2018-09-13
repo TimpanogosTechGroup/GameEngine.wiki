@@ -83,8 +83,8 @@ StartApp::~StartApp()
 
 	First, initialize the Game Engine and all the subsystems you will need
 
-	Second, initialize any other subsystems that are not initialized by the game engine
-		These are game specific subsystems
+	Second, initialize any other subsystems that are not initialized by the game
+        These are game specific subsystems
 
 	Third initialize the world and GUI manager etc. You can also load some resources, 
         basic ones just for the GUI
