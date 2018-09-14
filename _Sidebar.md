@@ -7,4 +7,5 @@
 * [Using the Crash handler](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Crash-Handler)
 
 ## Story and Characters
-* 
+* [Story Line](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Story-and-Characters)
+* Characters
