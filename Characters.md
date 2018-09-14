@@ -1,1 +1,0 @@
-Each character's detailed description.
