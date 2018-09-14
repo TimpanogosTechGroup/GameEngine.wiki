@@ -1,0 +1,1 @@
+Character in-depth details.
