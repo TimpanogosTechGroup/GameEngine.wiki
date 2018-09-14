@@ -4,4 +4,4 @@
 
 ## How to Use
 * [Using the Logger](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Logger)
-* [Using the Crash handler]
+* [Using the Crash handler](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Crash-Handler)
