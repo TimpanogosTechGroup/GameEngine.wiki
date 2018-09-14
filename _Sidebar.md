@@ -6,5 +6,5 @@
 * [Using the Logger](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Logger)
 * [Using the Crash handler](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Crash-Handler)
 
-## Story Line and Characters
+## Story and Characters
 * 
