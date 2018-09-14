@@ -1,1 +1,2 @@
-Lorem Ipsum (Fill with content later)
+This system will work similar to the JavaVM's exception handler. More instructions for using the crash handler will come in the near future.
+The system will be coupled with the Logger in the future for greater efficiency and functionality.
