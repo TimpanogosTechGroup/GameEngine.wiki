@@ -1,11 +1,12 @@
-This page is intended to explain the GitHub model we are using as well as provide a test example. It is meant to be a reference for when you create changes and work on tasks. I will specifically reference how to do things in the bash terminal. TortoiseGit is intuitive enough that you should be able to find the appropriate options in it, but I will go through steps for it as well for important parts.
+This page is intended to explain the GitHub model we are using as well as provide go through its steps. It is meant to be a reference as you work on tasks. I will specifically reference how to do things in the bash terminal. TortoiseGit is intuitive enough that you should be able to find the appropriate options in it, but I will go through steps for it as well for important parts.
 
 This reference will NOT explain how GitHub works (there are many tutorials out there).
+I recommend going [here](https://learngitbranching.js.org/) to get familiar with bash terminal commands and the GitHub in general.
 
 This page assumes:
 - Git is installed (https://git-scm.com/downloads)
 - A version of TortoiseGit installed (https://tortoisegit.org/download/)
-     *If you do not install TortoiseGit you can simply follow the Git Bash instructions
+     *If you do not install TortoiseGit you can follow the Git Bash instructions
 
 
 First point early on:
