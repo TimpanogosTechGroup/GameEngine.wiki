@@ -80,7 +80,7 @@ It is up to you to push after every commit or to wait and do it after several. T
 4:
 Continue to commit and push until the feature is completed.
 
-5.
+5:
 Once the feature is done, you create a Pull Request (PR) to merge them into the 'dev' branch.
 
 To do so:
