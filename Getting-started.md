@@ -242,3 +242,6 @@ int main(int argc, char** argv) {
 	return 0;
 }
 ```
+
+
+You should also be aware that if you had trouble with this the complete files can be found in the ['Start Files' directory](https://github.com/TimpanogosTechGroup/GameEngine/tree/dev/Setup%20Files) of the project. Just COPY them into your 'GameEngine' folder with all the other files and they should work. Make sure you understand how they work though, since they are how you start your own project.
