@@ -1,7 +1,7 @@
 ## Getting Started
 * [Cloning the repository](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Cloning-the-repository)
 * [Getting Set Up](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Getting-started)
-* [GitHub Reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/GitHub-Reference)
+* [GitHub Steps](https://github.com/TimpanogosTechGroup/GameEngine/wiki/GitHub-Steps)
 * [Editing Properties](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Editing-Properties)
 
 ## How to Use
