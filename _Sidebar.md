@@ -6,6 +6,10 @@
 ## How to Use
 * [Using the Logger](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Logger)
 * [Using the Crash handler](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Crash-Handler)
+* [Editing Properties](/Editing-Properties)
+
+## References
+* [Properties Reference](/Properties-Reference)
 
 ## Story and Characters
 * [Story Line](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Story-and-Characters)
