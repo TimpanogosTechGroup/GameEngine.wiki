@@ -14,4 +14,4 @@ A new bash terminal will open. Copy and run the following:
 
 This will clone the remote repo onto your computer.
 
-To start editing the code, see the [GitHub reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/GitHub-Reference).
+To start editing the code, see the [Getting started](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Getting-started) and the [GitHub reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/GitHub-Reference) pages.
