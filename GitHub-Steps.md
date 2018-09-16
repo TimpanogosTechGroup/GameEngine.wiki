@@ -5,8 +5,8 @@ I recommend going [here](https://learngitbranching.js.org/) to get familiar with
 
 This page assumes:
 - Git is installed (https://git-scm.com/downloads)
-- A version of TortoiseGit installed (https://tortoisegit.org/download/)
-     *If you do not install TortoiseGit you can follow the Git Bash instructions
+- A version of TortoiseGit installed (https://tortoisegit.org/download/) \
+       *If you do not install TortoiseGit you can follow the Git Bash instructions
 
 
 First point early on:
@@ -19,6 +19,7 @@ Here is a general workflow that you would follow when given a new task:
 4. Get the feature branch into a finished, stable state
 5. Create a pull request
 
+***
 1:
 Always try to make your code up-to-date with the remote repository before you make changes. This is much less of an issue since we will all be working on separate branches, but it will still make the process much easier when merging Pull Requests (PRs).
 
@@ -31,6 +32,7 @@ You can pull in TortoiseGit:
 
 If you get an error make sure that at the top of the window you have chosen a 'Remote Branch' (should always match the 'Local Branch').
 
+***
 2:
 A feature branch should be something larger than a minor change. It is NOT bound to a single file being added or changed. There can be as many changes as necessary in order to implement that feature.
 
@@ -49,6 +51,7 @@ What you have done is created a new branch under 'dev' and switched to it.
 To do this using the bash terminal you would enter: `git checkout -b [new branch name] dev`
 You use this same command to switch branches in the bash terminal, but the `-b` creates a new one.
 
+***
 3:
 From here on out you should stay on your feature branch as you make changes. Your feature branch should always remain ahead of the 'dev' branch since you are making changes.
 
@@ -77,9 +80,11 @@ In bash you would simply do: `git push origin [name of branch]`
 
 It is up to you to push after every commit or to wait and do it after several. The only thing to point out is that you should push before closing your computer, so all changes up to when you were last working are saved.
 
+***
 4:
 Continue to commit and push until the feature is completed.
 
+***
 5:
 Once the feature is done, you create a Pull Request (PR) to merge them into the 'dev' branch.
 
