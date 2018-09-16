@@ -17,7 +17,7 @@ The format is:\
 For example:\
 `renderMode fill`
 
-You must know the setting and appropriate values for that setting, otherwise, there will be an error. These can be found in the 'Properties.h' file or at the [Properties reference](link) page.
+You must know the setting and appropriate values for that setting, otherwise, there will be an error. These can be found in the 'Properties.h' file or at the [Properties reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Properties-Reference) page.
 
 Note that every setting already has a default value; if the setting is not in the file, it will automatically be set to the default when the program loads.
 
@@ -89,6 +89,6 @@ cameraZoom			= FLOAT
 cameraFOV			= FLOAT
 ```
 
-Also add this documentation the [Properties reference](link) page.
+Also add this documentation the [Properties reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Properties-Reference) page.
 
 Do not forget to add the actual implementation of the setting as well. An example of this would be where I add the 'gravity' property to the 'Properties.cpp' file and documentation, etc but forget to actually put it in the code where the PhysicsEngine.h references that value. We would then be changing a value that does nothing.
