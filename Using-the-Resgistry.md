@@ -1,1 +1,0 @@
-The Registry is a static class aimed at allowing certain instances of objects to be globally visible. This gets rid of needing to excessively pass objects around through function parameters. 
