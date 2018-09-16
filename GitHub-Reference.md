@@ -46,8 +46,7 @@ To create a feature branch:
 
 What you have done is created a new branch under 'dev' and switched to it.
 
-To do this using the bash terminal you would enter:
-`$ git checkout -b [new branch name] dev`
+To do this using the bash terminal you would enter: `git checkout -b [new branch name] dev`
 You use this same command to switch branches in the bash terminal, but the `-b` creates a new one.
 
 3:
