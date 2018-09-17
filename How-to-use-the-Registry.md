@@ -14,9 +14,7 @@ The Registry is a global registration of variables that can be used throughout t
 
 The Registry has a simple intuitive API, and since it is a static class you can very easily add instances of your own and get previously entered instances.
 
-
-
-
+## Getting Registered Entry's
 
 `Registry::GetEntry<[class type]>::GetRegistryEntry(const char* [name of the entry]);`
 
