@@ -11,6 +11,7 @@
 
 ## References
 * [Properties Reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Properties-Reference)
+* [Registry References](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Registry-References)
 
 ## Story and Characters
 * [Story Line](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Story-and-Characters)
