@@ -18,4 +18,4 @@ The Registry has a simple intuitive API, and since it is a static class you can 
 
 `Registry::GetEntry<[class type]>::GetRegistryEntry(const char* [name of the entry]);`
 
-This function is defined as a template function, 
+This function is defined as a template function, The [class type] is the class that the entry is, all registered entries are inherited from the base class RegiatryEntry. So when the registry gives you a specific entry it must be cast into another object before being able to use it. If it is unable to cast it will through an exception. You can either Cath the exception or let it pass and crash the game.
