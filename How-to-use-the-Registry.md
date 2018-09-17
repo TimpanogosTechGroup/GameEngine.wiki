@@ -5,16 +5,20 @@ The Registry is a static class aimed at allowing certain instances of objects to
  ### What is the Registry
 ***
 
-The Registry is a global registration of variables that can be used throughout the code without the need to explicitly passes the variable through a function. Some examples of using the Registry would be in rendering. The Render Engine instance is not passed around the Game Engine code. It can either be accessed through direct access to the Game Engine or can be accessed through the Registry.
-
+The Registry is a global registration of variables that can be used throughout the code without the need to explicitly pass the needed variable through a function. Some examples of using the Registry would be the rendering. The Render Engine instance is not passed around the Game Engine code. It can either be accessed through direct access to the Game Engine or can be accessed through the Registry.
 
 ***
 ### How to Use the Registry
 ***
 
-The Registry has a simple intuitive API, and since it is a static class you can very easily add instances of your own and get previously entered instances.
+The Registry has a simple intuitive API, and since it is a static class you can very easily add instances of your own and get previously registered instances.
 
 ## Getting Registered Entry's
+
+To use the Registry add this include to the top of your .h
+`#include "Registry.h"`
+
+Then use the following code to get the desired entry.
 
 `Registry::GetEntry<[class type]>::GetRegistryEntry(const char* [name of the entry]);`
 
