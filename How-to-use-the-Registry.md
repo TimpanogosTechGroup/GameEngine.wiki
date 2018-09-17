@@ -27,4 +27,6 @@ If you want to replace an entry or even use the Registry to register your own ob
 Every object that is registered in the Registry is inherited from the base class RegistryEntry.h this allows us to use the base class as the storage type and also explains why we need to cast objects before you can use them. The base class doesn't have any methods. Just extend your class with it and then you are ready to register your object.
 
 To register use this following template.
+`Registry::Register(std::string name, RegistryEntry* objectPointer)`
 
+This will store the pointer of the RegistryEntry in a hashmap using the "name" as the key.
