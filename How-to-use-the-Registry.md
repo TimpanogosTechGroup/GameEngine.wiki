@@ -5,6 +5,10 @@ The Registry is a static class aimed at allowing certain instances of objects to
 
 The Registry is a global registration of variables that can be used throughout the code without the need to explicitly pass the needed variable through a function. Some examples of using the Registry would be the rendering. The Render Engine instance is not passed around the Game Engine code. It can either be accessed through direct access to the Game Engine or can be accessed through the Registry.
 
+Also the registry in future versions will handle different types of registration. Any ideas let us know what you'd like to use it for.
+
+One thing to note about the Registry is that is does not do any memory management. Pointers added to the Registry will not be deleted by the Registry, it's only purpose is to increase the scope of objects from local to globally available.
+
 ## How to Use the Registry
 
 The Registry has a simple intuitive API, and since it is a static class you can very easily add instances of your own and get previously registered instances.
