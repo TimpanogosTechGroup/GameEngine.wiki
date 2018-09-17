@@ -7,6 +7,7 @@
 * [Using the Logger](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Logger)
 * [Using the Crash handler](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Using-the-Crash-Handler)
 * [Editing Properties](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Editing-Properties)
+* [How to use the Registry](https://github.com/TimpanogosTechGroup/GameEngine/wiki/How-to-use-the-Registry)
 
 ## References
 * [Properties Reference](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Properties-Reference)
