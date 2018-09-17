@@ -4,3 +4,5 @@ If you want to learn more about how to use the Registry read about it [here](htt
 
 Here is a list of entries defined by the Game Engine. Some major engine subsystems are stored in the Registry, here is the list.
 
+|Key|Value|
+|renderer|Renderer.h|
