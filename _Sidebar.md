@@ -15,4 +15,4 @@
 
 ## Story and Characters
 * [Story Line](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Story-and-Characters)
-* Characters
+* [Characters](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Characters)
