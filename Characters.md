@@ -5,6 +5,8 @@ Alexander (Defender of Men) DuCaine (Stems from the town in Normandy, Chenay)-De
 * Abilities: Wields a large broadsword which he can use to channel fire. Men under his command are less likely to become scared and react more quickly to his commands.
 
 Louis (Renowned Warrior) Durand (Enduring)-
+* Core Beliefs: Anything can be accomplished through hard work.
 
 Andromeda (To be Mindful of Man) LeClair (Bright, Clear)-
+* Core Beliefs: A day where nothing is learned is a day wasted.
 
