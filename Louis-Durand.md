@@ -1,8 +1,8 @@
-Louis (Renowned Warrior) Durand (Enduring)-Orphan of unknown origin, essentially raised by the villagers. Lives as
+Louis (Renowned Warrior) Durand (Enduring)-Orphan of unknown origin, essentially raised by the villagers. Lives as a castle servant, distinguished by his ingenuity and observational skills, works with animals and as a personal assistant to Alexander. Enjoys developing new ideas as well as building simple machines.
 
 * Core Beliefs: Anything can be accomplished through hard work.
-* Attributes:
-* Hubris:
+* Attributes: 17 years old, 5'9", dark brown hair, blue eyes. Rounded face, thin, pale, long fingers, slightly hunched over.
+* Hamartia: Lack of confidence, 
 * Abilities:
 * Relationship to Andromeda:
 * Relationship to Alexander:
