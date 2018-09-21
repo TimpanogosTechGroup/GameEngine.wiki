@@ -1,4 +1,4 @@
-Louis (Renowned Warrior) Durand (Enduring)-Orphan of unknown origin, essentially raised by the villagers. Lives as a castle servant, distinguished by his ingenuity and observational skills, works with animals and as a personal assistant to Alexander. Enjoys developing new ideas as well as building simple machines. Clumsy large motor skills, but small motor skills he is extremely deft.
+Louis (Renowned Warrior) Durand (Enduring)-Orphan of unknown origin, essentially raised by the villagers. Lives as a castle servant, distinguished by his ingenuity and observational skills, works with animals and as a personal assistant to Alexander. Enjoys developing new ideas as well as building simple machines. Clumsy large motor skills, but small motor skills he is extremely deft. Amiable and easy-going, he makes friends easily.
 
 ***
 
