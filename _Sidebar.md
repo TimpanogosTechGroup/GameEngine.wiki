@@ -16,6 +16,6 @@
 ## Story and Characters
 * [Story Line](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Story-and-Characters)
 * [Characters](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Characters)
-  * [Alexander DuCaine](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Alexander-Ducaine)
-  * [Louis Durand](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Louis-Durand)
-  * [Andromeda LeClair](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Andromeda-LeClair)
+ * [Alexander DuCaine](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Alexander-Ducaine)
+ * [Louis Durand](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Louis-Durand)
+ * [Andromeda LeClair](https://github.com/TimpanogosTechGroup/GameEngine/wiki/Andromeda-LeClair)
