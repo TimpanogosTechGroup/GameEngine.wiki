@@ -87,3 +87,9 @@ Continue to commit and push until the feature is completed.
 ***
 5:
 Once the feature is done, you create a Pull Request (PR) to merge them into the 'dev' branch.
+
+To do so:
+- Go to [Timpanogos Tech's GameEngine branches page](https://github.com/TimpanogosTechGroup/GameEngine/branches)
+- Next to the branch you created (make sure it's up to date, eg 'Push') select 'New pull request'
+
+An alert will be sent in slack channel '#pull_requests' every time there is a new pull request and when it has been successfully merged.
